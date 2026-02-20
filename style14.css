@@ -1,0 +1,62 @@
+section {
+    margin-top: 100px;
+}
+
+div {
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color:darkorange;
+    border: 2px solid black;
+    margin: 10px auto;
+}
+
+div:nth-last-of-type(2n) {
+    background-color: hotpink;
+}
+
+div:nth-last-of-type(3n) {
+    background-color: greenyellow;
+}
+
+/* 1. transform = rotate */
+
+#one {
+    /* transform: rotate(180deg); */
+     transform: rotate(-45deg);
+}
+
+/* 2. transform = scale */
+
+#two {
+    /* transform: scale(0.5) ; */ 
+
+    /* x-direction : 0.5 y-direction : 2 */
+    transform: scale(0.5,2);
+
+     /* x-direction only */
+     transform: scaleX(3);
+}
+
+/* 3. transform = translate */
+
+#three {
+         transform: translate(50px,50px);
+
+          /* y-direction only */ 
+          transform: translateY(100px);
+
+          transform: translateX(-200px);
+}
+
+/* 4. transform = skew */
+
+#four {
+    transform: skew(50deg);
+}
+
+/* All properties */
+
+#five {
+        transform: rotate(30deg) translate(150px);
+}

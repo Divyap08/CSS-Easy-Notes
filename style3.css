@@ -1,0 +1,24 @@
+h1{
+    text-align: center;
+    text-decoration: double underline;
+    font-family: fantasy;
+}
+
+h4{
+    text-align: right;
+    text-decoration: wavy red overline;
+    font-family:Didot, Helvetica, sans-serif;
+}
+
+h2{
+    text-align: end;
+}
+
+p{
+    text-align: justify;
+    font-weight: 600;
+    line-height: 2.5;
+    letter-spacing: 2px;
+    font-size: 18px;
+    font-family: sans-serif;
+}

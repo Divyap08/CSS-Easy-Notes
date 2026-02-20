@@ -1,0 +1,15 @@
+h2{
+    /* color:deeppink; */
+    /* color: rgb(255,255,0); */
+    /* color: rgb(120,0,120); */
+    color: #ff00ff;
+    /* color: #f0f; This is shorthand for writing hex */
+    }
+p{
+    color: white;
+    background: black;
+}
+button{
+    color: white;
+    background: blue;
+}

@@ -1,0 +1,8 @@
+div {
+    width: 200px;
+    height: 80px;
+    text-align: center;
+    background-color: indianred;
+    margin: 10px auto;
+    box-shadow: 2px 2px 5px black;
+}

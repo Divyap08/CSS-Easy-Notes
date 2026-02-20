@@ -1,0 +1,87 @@
+.box {
+    height: 100px;
+    width: 300px;
+    background-color: hotpink;
+
+    /* animation-name: fontAnimation; */
+    /* animation-name: colorAnimation; */
+
+    /* animation-name: widthAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal; */
+
+    /* animation shorthand */
+    /* animation: widthAnimation 2s ease-out 0s infinite reverse;*/
+    animation: mixAnimation 2s ease-out 0s 2 alternate;
+
+}     
+
+
+/* @keyframes fontAnimation {
+    from {
+        font-size:20px; 
+    }
+    to {
+        font-size:60px;
+     }
+}
+
+@keyframes colorAnimation {
+    from {
+        background-color:cyan;
+    }
+    to {
+        background-color: darkviolet;
+    }
+}
+
+@keyframes widthAnimation {
+    from {
+        width: 30px;
+    }
+    to {
+        width: 1200px;
+    }
+} */
+
+/* we can write multiple in one */
+
+/* @keyframes mixAnimation {
+    from {
+        font-size:20px; 
+        background-color:cyan;
+         width: 30px;
+    }
+    to {
+        font-size:60px;
+         background-color: darkviolet;
+          width: 1200px;
+          border-radius: 20px;
+     }
+} */
+
+/* in % */
+@keyframes mixAnimation {
+    0% {
+        font-size:20px; 
+        background-color:cyan;
+         width: 30px;
+    }
+    50% {
+        font-size:30px;
+        background-color: rgb(211, 0, 0);
+        width: 500px;
+        border-radius: 10px;
+     }
+
+
+    100% {
+        font-size:60px;
+         background-color: darkviolet;
+          width: 1200px;
+          border-radius: 20px;
+     }
+}

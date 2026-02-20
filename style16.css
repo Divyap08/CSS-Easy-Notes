@@ -1,0 +1,8 @@
+div {
+    width: 500px;
+    height: 700px;
+    background-color: lightcoral;
+    margin: 0 auto;
+    background: url(krishna.webp);
+    background-size: cover;
+}

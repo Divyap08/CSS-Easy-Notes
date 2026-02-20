@@ -1,0 +1,26 @@
+div {
+    height: 200px;
+    width: 200px;
+    /* when we set alpha value 0 nathing will appear */
+    background-color: rgba(255,0,0,0);
+    /* RED */
+    background-color: rgba(255,0,0,1);
+     /* Light red */
+    background-color: rgba(255,0,0,0.5);
+}
+
+/* Opacity */
+div {
+     height: 200px;
+     width: 200px;
+
+    /* Hex value for this = background-color: rgba(255,0,0,0.5);
+    Last two digits are alpha channel value */
+
+       background-color: #ff0000a1;
+}
+
+#opacity {
+    background-color: #ffa511;
+    opacity: 0.9;
+}

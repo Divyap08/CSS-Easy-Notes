@@ -1,0 +1,161 @@
+<!-- 
+ 1.Universal selector = to select everything in a document
+ ie.  *{
+          property: value;
+          }
+ 2.Element selector = selects all elements of the same type
+  ie.   h1{
+          property: value;
+          } 
+ 3.ID selector = selects an element based on the vaule of the element's id attribute
+   ie.    #myid{
+          property: value;
+          } 
+ 4.Class selector = selects elements based on their class attribute
+ie.       .myclass{
+          property: value;
+           }     
+ 5.Descendant Selector = selects all paragraph inside divs
+ie.         div p{
+          property: value;
+           }   
+Note: <p><p/>  --not here--
+       <span><p><p/><span/> --not here--
+       <div><p></p><div/>  --Here only appiled--      
+        
+  6.Adjacent Sibiling Combinator = heading3 that comes immediately after any paragraph
+  ie.      p + h3{
+          property: value;
+           } 
+Note: <p></P>    --here appiled bcz this is sibling relation--
+      <h3><h3/>  --here appiled--
+      <h3><h3/>
+      <div><h3><h3/><div/>
+        
+   7.Child combinator = selects all buttons which are direct children of spans
+    ie.     p > button{
+          property: value;
+           } 
+Note:  <div><p><p/><div/>    --th p is direct child of div not all only one level
+    
+    8.Attribute selector = selects element based on presence or value of a given attribute
+    ie.     input[attr="value"]{
+                  property: value;
+           } 
+                 
+
+------------------------------------------------------------------------------------------------------------------------
+Pseudo Class = a keyword added to selector that specifies a speical state of the selected element(s)
+ie. element:pseudoclass  --then only css property will apply
+:hover 
+ie.element:hover       (color, background will change after my cursor go on that particular element)
+:active                (after click on particular element )
+:checked               (when i tick on anything in checkbox/radio that font color/background will change)
+:nth-of-type           (help to select nth elements that mean suppose we have 5 buttons & we want to give yellow color to only odd (1,3,5)no buttons )
+
+------------------------------------------------------------------------------------------------------------------------
+
+
+Pseudo Element = a keyword added to a selector that lets you style a specific part of the selected element(s)
+::first-letter  (that mean you are selecting heading, paragraph in this only 1st letter property will change)
+::first-line    (only 1st line will change)
+::selection     (suppose i select some portion on browser & after selecting that portion i want to change css)
+
+--> 
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Chapter2</title>
+    <link rel="stylesheet" href="style5.css">
+    <link rel="stylesheet" href="style5,1.css">
+  </head>
+  <body>
+    <header>
+        <h1>Quora 
+            <button style="background-color: brown;" id="login">Log in</button>
+            <button id="signup">Sign up</button>
+        </h1>
+        <div>
+            <input type="text" placeholder="username">
+            <input type="password" placeholder="password">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/following">Following</a></li>
+                <li><a href="/answer">Answer</a></li>
+                <li><a href="/spaces">Spaces</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <div>
+        <p class="post">
+        Adam &nbsp;&nbsp;
+        <a class="follow" href="/adam">Follow /abc</a></span>
+        </p>
+        <h3>What is the highest salary for a spacex engineer?</h3>
+        <span>
+            <button class="upvote">+upvote</button>
+            <button>answer</button>
+        </span>
+        <hr />
+        </div>
+        <div>
+        <p class="post">
+        Bob &nbsp;&nbsp;
+        <a class="follow" href="/bob">Follow xyz</a>
+        </p>
+        <h3>What is the syllabus for JEE 2024?</h3>
+        <span>
+            <button class="upvote">+upvote</button>
+            <button>answer</button>
+        </span>
+        <hr />
+        </div>
+        <div>
+        <p class="post">
+        Catlyn &nbsp;&nbsp;&nbsp;&nbsp;
+        <a class="follow" href="/catlyn">Follow pqr</a>
+        </p>
+        <h3>Why is the sky blue?</h3>
+        <span>
+            <button class="upvote">+upvote</button>
+            <button>answer</button>
+        </span>
+        <hr />
+        </div>
+        <div>
+        <p class="post">
+            Dan &nbsp;&nbsp;&nbsp;&nbsp;
+            <a class="follow" href="/dan">Follow pqr</a>
+            </p>
+            <h3>Why is the sky blue?</h3>
+            <span>
+                <button class="upvote">+upvote</button>
+                <button>answer</button>
+            </span>
+            <hr />
+            </div>
+    </main>
+
+     <p>This is end of my website.Visit us on <a href="google.com">Google</a></p>
+     
+      <div id="myid">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur fuga neque cum, animi nulla consequuntur error? Quo quos, eum provident harum, recusandae magnam expedita ad quisquam vitae sit adipisci dolor.
+        Numquam ipsa eius possimus officia, quae fuga veritatis incidunt at sunt earum libero, inventore aperiam iste debitis nostrum illo provident sed pariatur, soluta odio! Nemo provident illum maiores facilis voluptas?</p>
+      </div>
+     <div>
+        <input type="radio" id="yes" name="agreement">
+        <label for="yes">Yes</label>
+        <input type="radio" id="no" name="agreement">
+        <label for="no">No</label>
+     </div>
+  </body>
+</html>

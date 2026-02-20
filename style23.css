@@ -1,0 +1,43 @@
+h1 {
+    background-color:indianred;
+    border: 2px solid black;
+}
+
+@media (width: 400px) {
+    h1 {
+        background-color: yellow;
+        color: red;
+    }
+
+    div {
+    height: 200px;
+    width: 200px;
+    background-color: chocolate;
+}
+}
+
+@media (min-width: 800px) {
+    h1 {
+        background-color:cyan;
+    }
+}
+
+
+@media (max-width: 400px) {
+    h1 {
+        background-color:rgb(3, 199, 10);
+    }
+}
+
+@media (min-width: 200px) and (max-width: 300px) {
+    h1 {
+        background-color:navy;
+    }
+}
+
+@media (orientation: landscape) {
+    h1 {
+        background-color: black;
+        color: azure;
+    }
+}

@@ -1,0 +1,114 @@
+/* Universal */
+*{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(251, 174, 212);
+}
+/* Element */
+h1{
+    color: #b92b27;
+    background-color: azure !important;
+}
+h3{
+    color: rgb(108, 3, 206);
+}
+/* Also we can combine them & separate by comma 
+h1, h3{
+color: red;
+} */
+ /*ID  */
+#login{
+    background-color: gold ;
+ }
+#signup{
+    background-color: cornflowerblue;
+} 
+/* Class */
+.upvote{
+    background-color: rosybrown;
+}
+/* Desecendant selector */
+/* p a{
+    color: rgb(243, 8, 23);
+    background-color: aquamarine;
+} */
+
+.post a{
+    color: rgb(243, 8, 23);
+    background-color: aquamarine;
+}
+
+nav ul li a{
+    color:rgb(249, 6, 156);
+}
+
+/* nav a{
+    color:rgb(249, 6, 156);
+} */
+/* Adjacent sibiling */
+p + h3{
+    text-decoration: underline;
+}
+.upvote + button{
+    background-color: cadetblue;
+}
+/* Child combinator */
+div > input{
+    background-color: rgb(201, 110, 240);
+    color: black;
+}
+/* Attribute selector */
+input[type="text"]{
+    color: #dd0202;
+}
+input[type="password"]{
+    color: green;
+}
+input[type]{
+    background-color: aliceblue;
+}
+
+/* hover */
+button:hover {
+    background-color: rgb(12, 0, 0);
+    color: azure;
+}
+h3:hover {
+    text-decoration: overline;
+}
+/* active */
+button:active{
+    background-color: red;
+}
+p:active {
+      font-weight: bolder;
+}
+/* checked   */
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bolder;
+}
+/* nth-of-type */
+div:nth-of-type(2n){
+    background-color: rgb(235, 224, 100);
+}
+/* first-letter */
+h1::first-letter {
+    color: deeppink;
+}
+/* first-line */
+p::first-line {
+    color: white;
+    font-weight: bolder;
+}
+/* selection */
+p::selection {
+    background-color: gold;
+}
+
+/* Lets check cascading property */
+h3 {
+    background-color: yellow;
+}
+h3 {
+    background-color: aqua;
+}

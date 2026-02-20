@@ -1,0 +1,64 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+h1{
+    color: #1b74e4;
+}
+.userbtn{
+    background-color: aqua;
+}
+#searchbtn{
+    color: white;
+    background-color: black;
+}
+
+
+/* for 2nd question = here 3 ways to solve this Q*/
+/* #myid{
+    color: red;
+    font-weight: bolder;
+} */
+
+/* div > p{
+    color: green;
+    font-weight: bolder;
+    text-transform: uppercase;
+} */
+
+div[id=myid] p{
+    color: rgb(79, 1, 131);
+    font-weight: bolder;
+    text-transform: lowercase;
+
+}
+
+/* 3rd */
+h1{
+    color: palevioletred;
+}
+#greet{
+    color: yellow;
+}
+.myClass{
+    color: brown;
+}
+
+div h3{
+    background-color: black;
+}
+.myClass{
+    background-color: blue;
+}
+h3{
+    background-color: green;
+}
+
+div.greetDiv .greet {
+    color: greenyellow;
+}
+.greetDiv p.greet {
+    color: blue;
+}
+.greetDiv .greet {
+    color: red;
+}

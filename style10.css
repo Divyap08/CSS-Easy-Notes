@@ -1,0 +1,43 @@
+/* h2 {
+    background-color: blueviolet;
+    display: inline;
+}
+
+span {
+    background-color: chartreuse;
+    display: block;
+} */
+
+/* 2 */
+
+/* span {
+    background-color: coral;
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 50px;
+    margin: 20px;
+}
+div {
+    background-color:greenyellow;
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 50px;
+    margin: 20px;
+} */
+
+/* 3 */
+
+div {
+    height: 150px;
+    width: 150px;
+    background-color: mediumvioletred;
+    border: 2px solid black;
+    margin: 5px;
+    display: inline-block;
+}
+
+#third {
+      display: none;
+}

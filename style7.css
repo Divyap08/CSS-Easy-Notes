@@ -1,0 +1,23 @@
+/* div {
+    background-color: blue;
+}
+p {
+    background-color: yellow;
+} */
+
+div {
+    background-color: deepskyblue;
+}
+
+/* form {
+    background-color: hotpink;
+} */
+input {
+    background-color: inherit;
+}
+button {
+    background-color: inherit;
+}
+button:hover {
+    background-color: brown;
+}

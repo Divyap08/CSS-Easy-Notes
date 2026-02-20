@@ -1,0 +1,68 @@
+h3{
+    background-color: lime;
+}
+
+/*
+1.Cascading Stylesheet =
+Cascade algorithms job is to select CSS declaration in order to determine the correct values for css properties.
+
+Cascading property only works when selector is same (h3)
+ when i import 
+style5.css
+style5,1.css
+
+background-color will (style5,1.css ) newly given from this file
+
+
+when i import 
+style5,1.css
+style5.css
+
+background-color will (style5.css ) newly given from this file 
+
+2.Selector Specificity =
+Specificity is an algorithm that calculates weight that is appiled to given css declaration
+
+when selector is not same
+
+<div><button></div  
+<button id="xyz">
+
+like this you want to change color using diff selectors
+
+Specificity is like 3 dight number
+
+id = 100th place
+
+class , attribute & pseudo-class = 10th place 
+
+element & pseudo-element = onces/unit place 
+
+----Remember This----
+1."ID > Class,attribute & pseudo-class > Element & pseudo-element "
+
+2.more selectors > less selectors 
+
+3.if Specificity is same then we will check Cascading(last mai aayi hoi property will apply)
+
+3.Inline Specificity = 
+Inline styles are more specific than id
+
+inline style =1000th place (but avoid this in projects)
+
+id = 100th place
+
+class , attribute & pseudo-class = 10th place 
+
+element & pseudo-element = once place 
+
+
+------------------------------------------------------------------------------------------
+ !important =
+to shhow most speicific thing in document
+
+(we use when we never want to change the property of anything, this having more priority than inline)
+
+h2 {
+    background-color: blue !important;
+} */

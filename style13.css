@@ -1,0 +1,27 @@
+/* div {
+    height: 200px;
+    width: 200px;
+    background-color: darkorchid;
+    transition-duration: 1s;
+    transition-delay: 1s;
+}
+
+div:hover {
+    background-color: deeppink;
+    border-radius: 50%;   
+} */
+
+
+div {
+    height: 200px;
+    width: 200px;
+    background-color: rgb(8, 246, 234);
+    margin-top: 10px;
+    margin: 0 auto;
+    transition: margin-top 2s ease-in-out 0.2s;
+}
+
+div:hover {
+         margin-top: 400px;
+         background-color: fuchsia;
+}
